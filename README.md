@@ -13,9 +13,9 @@
 
 </div>
 
-<small>Last Updated: 13:34:44 25-11-2026</small>
+<small>Last Updated: 13:26:05 26-11-2026</small>
 
-### Ranking: 1247954
+### Ranking: 1248487
 
 ### Progress: 144/4124
 
@@ -24,10 +24,6 @@
 | Easy | 100 | 978 |
 | Medium | 43 | 2152 |
 | Hard | 1 | 994 |
-
-## Badges
-
-<img src="https://assets.leetcode.com/static_assets/marketing/2024-50-lg.png" style="width: 100px;" title="50 Days Badge 2024" /><img src="https://assets.leetcode.com/static_assets/others/Top_SQL_50.png" style="width: 100px;" title="Top SQL 50" />
 
 ## Problems solved
 
