@@ -13,17 +13,7 @@
 
 </div>
 
-<small>Last Updated: 13:26:05 26-11-2026</small>
-
-### Ranking: 1248487
-
-### Progress: 144/4124
-
-| Difficulty | Solved | Total |
-|------------|--------|-------|
-| Easy | 100 | 978 |
-| Medium | 43 | 2152 |
-| Hard | 1 | 994 |
+<small>Last Updated: 13:15:43 27-11-2026</small>
 
 ## Problems solved
 
