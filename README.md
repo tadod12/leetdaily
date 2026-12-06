@@ -13,17 +13,17 @@
 
 </div>
 
-<small>Last Updated: 12:40:46 05-12-2026</small>
+<small>Last Updated: 12:23:53 06-12-2026</small>
 
-### Ranking: 1253097
+### Ranking: 1253619
 
-### Progress: 144/4129
+### Progress: 144/4137
 
 | Difficulty | Solved | Total |
 |------------|--------|-------|
-| Easy | 100 | 978 |
-| Medium | 43 | 2155 |
-| Hard | 1 | 996 |
+| Easy | 100 | 979 |
+| Medium | 43 | 2160 |
+| Hard | 1 | 998 |
 
 ## Badges
 
