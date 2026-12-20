@@ -13,7 +13,21 @@
 
 </div>
 
-<small>Last Updated: 10:34:02 19-12-2026</small>
+<small>Last Updated: 10:16:09 20-12-2026</small>
+
+### Ranking: 1261619
+
+### Progress: 144/4147
+
+| Difficulty | Solved | Total |
+|------------|--------|-------|
+| Easy | 100 | 981 |
+| Medium | 43 | 2164 |
+| Hard | 1 | 1002 |
+
+## Badges
+
+<img src="https://assets.leetcode.com/static_assets/marketing/2024-50-lg.png" style="width: 100px;" title="50 Days Badge 2024" /><img src="https://assets.leetcode.com/static_assets/others/Top_SQL_50.png" style="width: 100px;" title="Top SQL 50" />
 
 ## Problems solved
 
